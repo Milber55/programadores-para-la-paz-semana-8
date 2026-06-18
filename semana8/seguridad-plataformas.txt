@@ -1,0 +1,5 @@
+1. Utilizar contraseñas seguras y únicas.
+2. Activar la autenticación en dos pasos.
+3. Realizar copias de seguridad periódicas.
+4. Mantener el software actualizado.
+5. Restringir el acceso a usuarios autorizados.

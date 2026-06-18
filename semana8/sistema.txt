@@ -1,0 +1,8 @@
+uname -a:
+Muestra información del sistema operativo y del kernel.
+
+whoami:
+Muestra el nombre del usuario actual.
+
+Utilidad:
+Permite conocer y administrar mejor el sistema donde se ejecutan los servicios.
